@@ -1,18 +1,22 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Kalkulator penyelesaian Pertidaksamaan Linear dan Harga Mutlak dengan langkah aljabar rasional eksak, garis bilangan SVG, dan grafik Kartesius." />
-  <title>Pertidaksamaan Linear dan Harga Mutlak</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='monospace' font-size='30' font-weight='700' fill='%23ffffff'%3E%7Cx%7C%3C/text%3E%3C/svg%3E" />
+  <meta name="description"
+    content="Kalkulator penyelesaian Pertidaksamaan Linear dan Harga Mutlak dengan langkah aljabar rasional eksak, garis bilangan SVG, dan grafik Kartesius." />
+  <title>Kaltimut: Pertidaksamaan Linear dan Harga Mutlak</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='monospace' font-size='30' font-weight='700' fill='%23ffffff'%3E%7Cx%7C%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body>
   <div class="app-shell">
     <header class="app-header">
       <a href="index.html" class="back-link" aria-label="Kembali ke Beranda">&larr; Beranda</a>
-      <h1>Pertidaksamaan Linear dan Harga Mutlak</h1>
+      <h1>Kaltimut</h1>
     </header>
 
     <main class="main-grid">
@@ -20,24 +24,11 @@
       <section class="card input-panel" aria-label="Input Pertidaksamaan">
 
         <div class="type-tabs" role="tablist" aria-label="Jenis Pertidaksamaan">
-          <button
-            type="button"
-            role="tab"
-            id="tab-linear"
-            class="tab-btn is-active"
-            data-type="linear"
-            aria-selected="true"
-          >
+          <button type="button" role="tab" id="tab-linear" class="tab-btn is-active" data-type="linear"
+            aria-selected="true">
             Linear <span class="tab-formula">ax + b □ c</span>
           </button>
-          <button
-            type="button"
-            role="tab"
-            id="tab-absolute"
-            class="tab-btn"
-            data-type="absolute"
-            aria-selected="false"
-          >
+          <button type="button" role="tab" id="tab-absolute" class="tab-btn" data-type="absolute" aria-selected="false">
             Harga Mutlak <span class="tab-formula">|ax + b| □ c</span>
           </button>
         </div>
@@ -50,12 +41,14 @@
           <div class="fields-grid">
             <div class="field">
               <label for="input-a">Koefisien <span class="mono">a</span></label>
-              <input id="input-a" name="a" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="mis. 3 atau 1/3" value="3" required />
+              <input id="input-a" name="a" type="text" inputmode="text" autocomplete="off" spellcheck="false"
+                placeholder="mis. 3 atau 1/3" value="3" required />
             </div>
 
             <div class="field">
               <label for="input-b">Konstanta <span class="mono">b</span></label>
-              <input id="input-b" name="b" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="mis. -2 atau -2/5" value="-2" required />
+              <input id="input-b" name="b" type="text" inputmode="text" autocomplete="off" spellcheck="false"
+                placeholder="mis. -2 atau -2/5" value="-2" required />
             </div>
 
             <div class="field">
@@ -70,7 +63,8 @@
 
             <div class="field">
               <label for="input-c">Konstanta <span class="mono">c</span></label>
-              <input id="input-c" name="c" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="mis. 4 atau 5/3" value="4" required />
+              <input id="input-c" name="c" type="text" inputmode="text" autocomplete="off" spellcheck="false"
+                placeholder="mis. 4 atau 5/3" value="4" required />
             </div>
           </div>
 
@@ -98,13 +92,15 @@
             <button type="button" class="preset-btn" data-type="absolute" data-a="1" data-b="1" data-op="<" data-c="-2">
               |x + 1| &lt; -2
             </button>
-            <button type="button" class="preset-btn" data-type="absolute" data-a="1" data-b="1" data-op=">=" data-c="-2">
+            <button type="button" class="preset-btn" data-type="absolute" data-a="1" data-b="1" data-op=">="
+              data-c="-2">
               |x + 1| &ge; -2
             </button>
             <button type="button" class="preset-btn" data-type="linear" data-a="-2" data-b="4" data-op=">" data-c="0">
               -2x + 4 &gt; 0
             </button>
-            <button type="button" class="preset-btn" data-type="absolute" data-a="1/3" data-b="-2" data-op="&lt;=" data-c="6">
+            <button type="button" class="preset-btn" data-type="absolute" data-a="1/3" data-b="-2" data-op="&lt;="
+              data-c="6">
               |(1/3)x - 2| &le; 6
             </button>
           </div>
@@ -145,8 +141,10 @@
           <div class="viz-header">
             <h2 class="card-title">Grafik Kartesius</h2>
             <div class="viz-legend-inline">
-              <span class="legend-chip"><span class="swatch swatch-curve"></span> <span id="legend-curve-label">y = 3x - 2</span></span>
-              <span class="legend-chip"><span class="swatch swatch-line"></span> <span id="legend-line-label">y = 4</span></span>
+              <span class="legend-chip"><span class="swatch swatch-curve"></span> <span id="legend-curve-label">y = 3x -
+                  2</span></span>
+              <span class="legend-chip"><span class="swatch swatch-line"></span> <span id="legend-line-label">y =
+                  4</span></span>
               <span class="legend-chip"><span class="swatch swatch-shade"></span> Daerah HP (sumbu-x)</span>
             </div>
           </div>
@@ -171,4 +169,5 @@
   <script src="js/visualizer.js"></script>
   <script src="js/app.js"></script>
 </body>
+
 </html>
